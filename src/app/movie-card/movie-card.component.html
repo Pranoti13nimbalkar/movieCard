@@ -1,0 +1,53 @@
+
+
+<div class="card">
+    <div class=" card-header d-flex justify-content-between align-items center">
+         <h2 class="title">{{getMovie.title}}</h2>
+         <div  [ngClass]="{
+          'text-success':getMovie.rating >=7,
+          'text-warning':getMovie.rating >=4 && getMovie.rating<7,
+          'text-danger':getMovie.rating < 4
+         }">
+           <p  
+         class="d-flex align-items-center">{{getMovie.rating}}<mat-icon fontIcon="star"></mat-icon></p>
+         </div>
+        
+    </div>
+ 
+  <div class="card-body h-100 ">
+    <div class="img-container">
+            <img mat-card-image class="img-fluid" [src]="getMovie.avatarUrl || getMovie.posterUrl" [alt]="getMovie.title">
+    </div>
+   
+    <div class="d-flex justify-content-between align-items-center">
+      <p>
+      Release Year : {{getMovie.year}}
+    </p>
+    <p  *ngIf="getMovie.isHit ;  else thumb_down">
+        <mat-icon class="text-success" fontIcon="thumb_up"> Hit</mat-icon>
+    </p>
+    <ng-template #thumb_down>
+          <mat-icon  class="text-danger"  fontIcon="thumb_down"></mat-icon>
+    </ng-template>
+    </div>
+    <p>The story reveals why Kattappa killed Baahubali and the rise of Mahendra Baahubali.</p>
+  
+    <div class="overlay text-center">
+       <h3>
+       {{getMovie.title}}
+       </h3>
+       <p>genre : {{getMovie.genre}} </p>
+       <p>
+        duration: {{getMovie.duration}}
+       </p>
+         <p>
+        language: {{getMovie.language}}
+       </p>
+       <p> director: 'Sriram Raghavan',</p>
+   </div>
+  </div>
+   
+</div>
+
+
+   

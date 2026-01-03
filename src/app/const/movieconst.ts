@@ -1,0 +1,138 @@
+import { IMovie } from "../models/movie";
+
+export const movies : Array<IMovie> = [
+  {
+    id: 3,
+    title: 'Dangal',
+    genre: 'Sports Drama',
+    desc:'A former wrestler trains his daughters to become world-class wrestlers and challenges societal norms.',
+    year: 2016,
+    rating: 8.4,
+    duration: '2h 41m',
+    language: 'Hindi',
+    director: 'Nitesh Tiwari',
+    isHit: true,
+    releaseType: 'Theatre',
+    posterUrl: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-ZKohh8eYjH9J9VO78MV5pO7Qk4JziTzv3Q&s'
+  },
+  {
+    id: 4,
+    title: 'Baahubali: The Beginning',
+    genre: 'Epic Action',
+     desc:'A young man discovers his royal heritage and the legacy of a fallen kingdom.',
+    year: 2015,
+    rating: 8.0,
+    duration: '2h 39m',
+    language: 'Telugu',
+    director: 'S. S. Rajamouli',
+    isHit: true,
+    releaseType: 'Theatre',
+    posterUrl: 'https://image.tmdb.org/t/p/w500/9BAjt8nSSms62uOVYn1t3C3dVto.jpg'
+  },
+  {
+    id: 5,
+    title: 'Baahubali 2',
+    genre: 'Epic Action',
+     desc:'The story reveals why Kattappa killed Baahubali and the rise of Mahendra Baahubali.',
+    year: 2017,
+    rating: 8.2,
+    duration: '2h 47m',
+    language: 'Telugu',
+    director: 'S. S. Rajamouli',
+    isHit: true,
+    releaseType: 'Theatre',
+    posterUrl: 'https://img10.hotstar.com/image/upload/f_auto,q_auto/sources/r1/cms/prod/8819/1418819-i-966770c33cef'
+  },
+  {
+    id: 6,
+    title: 'Drishyam',
+    genre: 'Thriller',
+     desc:'A man uses his intelligence to protect his family from the consequences of an unexpected crime.',
+    year: 2015,
+    rating: 8.3,
+    duration: '2h 43m',
+    language: 'Hindi',
+    director: 'Nishikant Kamat',
+    isHit: true,
+    avatarUrl: 'https://upload.wikimedia.org/wikipedia/en/8/8a/Drishyam_2015_film.jpg'
+  },
+  {
+    id: 7,
+    title: 'Pushpa',
+    genre: 'Action',
+     desc:'A laborer rises through the ranks of a red sandalwood smuggling syndicate.',
+    year: 2021,
+    rating: 7.6,
+    duration: '2h 59m',
+    language: 'Telugu',
+    director: 'Sukumar',
+    isHit: true,
+    posterUrl: 'https://www.cinejosh.com/newsimg/newsmainimg/pushpa-2-heats-up-romantic-third-song-on-the-horizon_b_2309241147.jpg'
+  },
+  {
+    id: 8,
+    title: 'RRR',
+    genre: 'Action Drama',
+     desc:'A fictional story about two legendary freedom fighters and their journey.',
+    year: 2022,
+    rating: 4.0,
+    duration: '3h',
+    language: 'Telugu',
+    isHit: false,
+    director: 'S. S. Rajamouli',
+    posterUrl: 'https://i.ytimg.com/vi/GY4BgdUSpbE/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLCcVCx07G8cUzaF9fK0WVaVpaWkxQ'
+  },
+  {
+    id: 9,
+    title: 'Lagaan',
+    genre: 'Drama',
+     desc:'Villagers challenge British officers to a cricket match to avoid heavy taxes.',
+    year: 2001,
+    rating: 5.1,
+    duration: '3h 44m',
+    isHit: true,
+    language: 'Hindi',
+
+    director: 'Ashutosh Gowariker',
+    posterUrl: 'https://upload.wikimedia.org/wikipedia/en/b/b6/Lagaan.jpg'
+  },
+  {
+    id: 10,
+    title: 'Sholay',
+    genre: 'Action',
+     desc:'Two criminals are hired to capture a ruthless dacoit in a small village.',
+    year: 1975,
+    rating: 4.2,
+    duration: '3h 24m',
+    language: 'Hindi',
+    director: 'Ramesh Sippy',
+    isHit: true,
+    posterUrl: 'https://m.media-amazon.com/images/M/MV5BNmI1NTRmMWQtNDJlZC00MGIzLWEwYzctYTQwNTI2NWNjM2MwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg'
+  },
+  {
+    id: 11,
+    title: 'PK',
+    genre: 'Comedy Drama',
+     desc:'An alien questions religious dogmas after landing on Earth.',
+    year: 2014,
+    rating: 3.1,
+    duration: '2h 33m',
+    language: 'Hindi',
+    isHit: true,
+    director: 'Rajkumar Hirani',
+    posterUrl: 'https://m.media-amazon.com/images/M/MV5BMTYzOTE2NjkxN15BMl5BanBnXkFtZTgwMDgzMTg0MzE@._V1_FMjpg_UX1000_.jpg'
+  },
+  {
+    id: 12,
+    title: 'Andhadhun',
+    genre: 'Crime Thriller',
+     desc:'A blind pianist becomes entangled in a series of mysterious crimes.',
+    year: 2018,
+    rating: 8.2,
+    duration: '2h 19m',
+    language: 'Hindi',
+    director: 'Sriram Raghavan',
+    isHit: true,
+    posterUrl: 'https://akm-img-a-in.tosshub.com/indiatoday/images/photo_gallery/202409/andhadhun_imdb.jpg?VersionId=ANs0AW4ki.7zbJD_Blv94oGIqHJfRpwK&size=686:*'
+  }
+];
